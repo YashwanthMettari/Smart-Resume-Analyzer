@@ -1,0 +1,6 @@
+# These are the commands executed by setup.bat
+
+python -m venv resume_env
+resume_env\Scripts\activate
+pip install -r setup\requirements.txt --index-url https://download.pytorch.org/whl/cpu
+streamlit run app.py
